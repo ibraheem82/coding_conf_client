@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Inconsolata';
+  src: url('/assets/fonts/Inconsolata-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: 100 900;
+}
+
+body {
+  @apply bg-neutral-900 text-neutral-0 font-sans min-h-screen relative overflow-x-hidden;
+  background-image: url('/assets/images/background-mobile.png');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+@media (min-width: 768px) {
+  body {
+    background-image: url('/assets/images/background-tablet.png');
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    background-image: url('/assets/images/background-desktop.png');
+  }
+}
